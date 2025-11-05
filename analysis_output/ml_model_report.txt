@@ -1,0 +1,25 @@
+
+MACHINE LEARNING MODEL REPORT
+============================================================
+
+MODEL: Random Forest Classifier
+TASK: Revenue Category Prediction
+
+ACCURACY: 97.00%
+
+CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+        High       1.00      0.97      0.99        78
+         Low       1.00      0.50      0.67         2
+      Medium       0.87      1.00      0.93        20
+
+    accuracy                           0.97       100
+   macro avg       0.96      0.82      0.86       100
+weighted avg       0.97      0.97      0.97       100
+
+
+MODEL FEATURES:
+quantity, unit_price, month, day_of_week
+
+Model saved to: /opt/airflow/analysis_output/revenue_classifier.pkl

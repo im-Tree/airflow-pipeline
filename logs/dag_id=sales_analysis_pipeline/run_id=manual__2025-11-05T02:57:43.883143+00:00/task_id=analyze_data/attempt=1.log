@@ -1,0 +1,47 @@
+{"timestamp":"2025-11-05T03:00:49.524899Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T03:00:49.527076Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/sales_analysis_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T03:00:58.462990Z","level":"info","event":"generated new fontManager","logger":"matplotlib.font_manager","filename":"font_manager.py","lineno":1639}
+{"timestamp":"2025-11-05T03:01:10.195122Z","level":"info","event":"✓ Retrieved 500 records for analysis","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:11.351701Z","level":"info","event":"✓ Saved chart: /opt/airflow/analysis_output/revenue_by_category.png","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:12.223280Z","level":"info","event":"✓ Saved chart: /opt/airflow/analysis_output/revenue_by_region.png","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.317714Z","level":"info","event":"✓ Saved chart: /opt/airflow/analysis_output/revenue_trend.png","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.332768Z","level":"info","event":"✓ Generated analysis report: /opt/airflow/analysis_output/analysis_report.txt","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.333126Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.333432Z","level":"info","event":"SALES ANALYSIS REPORT","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.333738Z","level":"info","event":"Generated: 2025-11-05 03:01:13","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.334100Z","level":"info","event":"============================================================","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.334395Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.334837Z","level":"info","event":"SUMMARY STATISTICS:","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.335121Z","level":"info","event":"- Total Transactions: 500","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.335378Z","level":"info","event":"- Total Revenue: $677,991.85","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.335838Z","level":"info","event":"- Average Order Value: $1355.98","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.336223Z","level":"info","event":"- Total Quantity Sold: 2,733","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.336666Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.337033Z","level":"info","event":"TOP 5 CATEGORIES BY REVENUE:","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.337463Z","level":"info","event":"category","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.337909Z","level":"info","event":"Books          182922.36","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.338255Z","level":"info","event":"Electronics    152822.67","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.338778Z","level":"info","event":"Food           149675.97","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.339384Z","level":"info","event":"Home           107820.31","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.339867Z","level":"info","event":"Clothing        84750.54","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.340424Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.340975Z","level":"info","event":"REGIONAL BREAKDOWN:","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.341519Z","level":"info","event":"region","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.341847Z","level":"info","event":"South    190624.28","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.342177Z","level":"info","event":"West     165594.58","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.342548Z","level":"info","event":"North    162201.20","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.342836Z","level":"info","event":"East     159571.79","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.343470Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.343833Z","level":"info","event":"TOP 5 PRODUCTS BY REVENUE:","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.344375Z","level":"info","event":"product_name","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.344762Z","level":"info","event":"Anything Reason     45380.55","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.345263Z","level":"info","event":"Law Section         28299.28","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.345809Z","level":"info","event":"In Experience       24925.53","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.346272Z","level":"info","event":"Little Gun          23617.66","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.346579Z","level":"info","event":"Service Physical    23177.81","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.346871Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.347147Z","level":"info","event":"ANALYSIS COMPLETE","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.347407Z","level":"info","event":"Charts saved to: /opt/airflow/analysis_output","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.347687Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:13.330153Z","level":"info","event":"Done. Returned value was: /opt/airflow/analysis_output/analysis_report.txt","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}
+{"timestamp":"2025-11-05T03:01:13.331024Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019a51f2-e41b-724c-a728-84a03693bd51'), task_id='analyze_data', dag_id='sales_analysis_pipeline', run_id='manual__2025-11-05T02:57:43.883143+00:00', try_number=1, dag_version_id=UUID('019a51cd-c1fb-7813-9a48-3981bb487fc7'), map_index=-1, hostname='070d9eb7e5fe', context_carrier={}, task=<Task(_PythonDecoratedOperator): analyze_data>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=2, start_date=datetime.datetime(2025, 11, 5, 3, 0, 49, 91267, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1352}

@@ -1,0 +1,31 @@
+{"timestamp":"2025-11-05T03:00:49.557002Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T03:00:49.559231Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/sales_analysis_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T03:01:10.959690Z","level":"info","event":"✓ Trained ML model with accuracy: 97.00%","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.961147Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.961474Z","level":"info","event":"MACHINE LEARNING MODEL REPORT","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.962573Z","level":"info","event":"============================================================","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.963017Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.963338Z","level":"info","event":"MODEL: Random Forest Classifier","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.963662Z","level":"info","event":"TASK: Revenue Category Prediction","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.964132Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.964410Z","level":"info","event":"ACCURACY: 97.00%","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.964723Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.965297Z","level":"info","event":"CLASSIFICATION REPORT:","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.965678Z","level":"info","event":"              precision    recall  f1-score   support","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.966057Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.966399Z","level":"info","event":"        High       1.00      0.97      0.99        78","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.966705Z","level":"info","event":"         Low       1.00      0.50      0.67         2","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.967095Z","level":"info","event":"      Medium       0.87      1.00      0.93        20","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.967503Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.967922Z","level":"info","event":"    accuracy                           0.97       100","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.968549Z","level":"info","event":"   macro avg       0.96      0.82      0.86       100","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.969248Z","level":"info","event":"weighted avg       0.97      0.97      0.97       100","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.970614Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.971330Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.972157Z","level":"info","event":"MODEL FEATURES:","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.972875Z","level":"info","event":"quantity, unit_price, month, day_of_week","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.973407Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.973837Z","level":"info","event":"Model saved to: /opt/airflow/analysis_output/revenue_classifier.pkl","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.974185Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T03:01:10.960637Z","level":"info","event":"Done. Returned value was: /opt/airflow/analysis_output/ml_model_report.txt","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}
+{"timestamp":"2025-11-05T03:01:10.962135Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019a51f2-e41c-7d49-bf46-ec9f34e27ebf'), task_id='train_simple_model', dag_id='sales_analysis_pipeline', run_id='manual__2025-11-05T02:57:43.883143+00:00', try_number=1, dag_version_id=UUID('019a51cd-c1fb-7813-9a48-3981bb487fc7'), map_index=-1, hostname='070d9eb7e5fe', context_carrier={}, task=<Task(_PythonDecoratedOperator): train_simple_model>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=2, start_date=datetime.datetime(2025, 11, 5, 3, 0, 49, 111566, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1352}

@@ -1,0 +1,6 @@
+apache-airflow-providers-postgres
+pandas
+matplotlib
+seaborn
+scikit-learn
+Faker==37.12.0

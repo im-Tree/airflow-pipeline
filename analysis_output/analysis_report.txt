@@ -1,0 +1,36 @@
+
+SALES ANALYSIS REPORT
+Generated: 2025-11-05 03:01:13
+============================================================
+
+SUMMARY STATISTICS:
+- Total Transactions: 500
+- Total Revenue: $677,991.85
+- Average Order Value: $1355.98
+- Total Quantity Sold: 2,733
+
+TOP 5 CATEGORIES BY REVENUE:
+category
+Books          182922.36
+Electronics    152822.67
+Food           149675.97
+Home           107820.31
+Clothing        84750.54
+
+REGIONAL BREAKDOWN:
+region
+South    190624.28
+West     165594.58
+North    162201.20
+East     159571.79
+
+TOP 5 PRODUCTS BY REVENUE:
+product_name
+Anything Reason     45380.55
+Law Section         28299.28
+In Experience       24925.53
+Little Gun          23617.66
+Service Physical    23177.81
+
+ANALYSIS COMPLETE
+Charts saved to: /opt/airflow/analysis_output
